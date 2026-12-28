@@ -1,0 +1,11 @@
+Item,Detail
+Retrieval date,2026-12-25
+Query,Bromoviridae[Organism] (NCBI Nucleotide)
+Retrieved,11531
+Included,11152
+Segment rule,">4,000 nt = multiple/concatenated (checked first); then explicit qualifier/definition > gene-inferred (1a=RNA1; 2a/2b/RdRp=RNA2; MP/CP=RNA3); segments never summed"
+CMV definition,"Deposited organism label set: cucumber mosaic cucumovirus (5,345) + Cucumovirus CMV (22) + Cucumber mosaic virus (2) + strain/isolate labels (10) = 5,379. Taxonomy-string element Cucumovirus CMV alone gives 5,355 and misses 24 label records whose taxonomy ends at genus Cucumovirus."
+Complete-like,"Length proxy: RNA1 >=2,900 nt; RNA2 >=2,300 nt; RNA3 >=1,900 nt. Sensitivity: thresholds +/-5% and upper-bound caps RNA1 <=3,800, RNA2 <=3,300, RNA3 <=2,900 nt (sheet S5)."
+Exclusion order,"Duplicate accession first (none present), then non-Bromoviridae taxonomy, patent, synthetic/vector, satellite RNA, standalone RNA4, length <200 nt. Patent: GenBank division PAT (re-parsed for the fixed accession list) OR patent word/number in definition OR patent number in journal field; division PAT = 288, identical to the pattern-based set."
+Country rule,"Sample country from geo_loc_name before colon. Submitter country only from the Direct Submission address after Submitted (date) in the journal field; latest country name/alias in the address, case-insensitive, common alias list shared with the companion family audits. Mismatch denominator is paired records only; missingness itemised in Table4. Reference-mention sensitivity not performed: reference titles were not retained at retrieval."
+ICTV note,"Genus from NCBI taxonomy. Table 3 and Figure 2B rank records by ICTV binomial species (MSL41, 52 species, 6 genera), assigned by exact binomial match of taxonomy-string final element or organism label only (sheet S6); 10,836 assigned, 316 unassigned at species level and not merged into any species. Cucumovirus CMV = 5,377 by binomial matching; the CMV cohort by deposited organism label set = 5,379 (difference: 2 unassigned Cucumber mosaic virus records). No sequence-based species verification."

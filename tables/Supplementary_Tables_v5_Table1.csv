@@ -1,0 +1,21 @@
+Category,n,% (of retrieved / included / segment)
+"Retrieved (Bromoviridae[Organism], 2026-12-25)",11531,100
+Excluded: Patent sequence,288,2.5
+Excluded: Length <200 nt,73,0.63
+Excluded: Standalone subgenomic RNA4 (non-genomic),14,0.12
+Excluded: Synthetic/vector construct,2,0.02
+Excluded: Non-Bromoviridae (taxonomy),1,0.01
+Excluded: Satellite RNA (non-genomic),1,0.01
+Included,11152,96.71
+Segment: RNA3,6909,61.95
+Segment: RNA2,2131,19.11
+Segment: RNA1,1660,14.89
+Segment: Unassigned,443,3.97
+Segment: Multiple/concatenated,9,0.08
+Complete-like RNA3,1319,19.09
+Complete-like RNA2,1200,56.31
+Complete-like RNA1,1095,65.96
+Complete-like total (primary thresholds),3614,32.41
+Complete-like total (thresholds -5%),3693,33.12
+Complete-like total (thresholds +5%),3424,30.7
+Complete-like total (with upper-bound caps),3603,32.31

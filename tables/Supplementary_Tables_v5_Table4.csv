@@ -1,0 +1,18 @@
+Item,Records,% of included (unless stated)
+Host present,9855,88.4
+Sample country present,10152,91
+Submitter country present (Direct Submission affiliation),11062,99.2
+Collection date present,7517,67.4
+Isolate present,9973,89.4
+Segment qualifier present,5351,48
+Paired sample and submitter country (comparison denominator),10147,90.99
+Excluded from comparison: sample country only,5,0.04
+Excluded from comparison: submitter country only,915,8.2
+Excluded from comparison: neither country,85,0.76
+Country mismatch (primary),1591,15.68% of paired (95% CI 14.99-16.40)
+Country mismatch (batch-excluded sensitivity),1159,"11.93% of 9,715 paired excl. Tunisia sample to France submitter batch (95% CI 11.30-12.59)"
+ICTV MSL41 species represented (exact binomial match),52/52,"10,836 records assigned (97.17% of included)"
+Reference mention fallback sensitivity,not performed,reference titles not retained at retrieval
+South Korea records,667,5.98
+CMV within South Korea,536,80.36% of South Korea records
+Complete-like within South Korea,414,62.07% of South Korea records
